@@ -1,0 +1,47 @@
+[
+  {
+    "check": "01-black",
+    "command": "python -m black --check --diff src tests",
+    "exit_code": 123
+  },
+  {
+    "check": "02-flake8",
+    "command": "python -m flake8 src --extend-ignore=CCR001",
+    "exit_code": 1
+  },
+  {
+    "check": "03-complexity",
+    "command": "python -m flake8 src --select=CCR001 --max-cognitive-complexity=7",
+    "exit_code": 1
+  },
+  {
+    "check": "04-pyrefly",
+    "command": "python -m pyrefly check --python-interpreter-path /Users/xelsinki/Documents/Codex/2026-12-13/new-chat/work/venv/bin/python",
+    "exit_code": 1
+  },
+  {
+    "check": "05-vulture-src",
+    "command": "python -m vulture src",
+    "exit_code": 3
+  },
+  {
+    "check": "06-bandit-src",
+    "command": "python -m bandit -r src",
+    "exit_code": 1
+  },
+  {
+    "check": "07-pytest",
+    "command": "python -m pytest -q",
+    "exit_code": 2
+  },
+  {
+    "check": "08-vulture-tests",
+    "command": "python -m vulture tests",
+    "exit_code": 3
+  },
+  {
+    "check": "09-bandit-tests",
+    "command": "python -m bandit -r tests",
+    "exit_code": 1
+  }
+]
