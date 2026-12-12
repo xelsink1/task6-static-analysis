@@ -92,7 +92,8 @@ class ApiClient(IAccountDataSource, IAuthorizationSource):
 
     def ping_server(self, host: str) -> subprocess.Popen:
         # Validated host, absolute executable and shell=False prevent injection.
-        return subprocess.Popen(self._ping_command(host, 1))  # nosec B603
+        command = self._ping_command(host, 1)
+        return subprocess.Popen(command)  # nosec B603
 
     def ping(self, host: str, retry_count: int) -> bool:
         if retry_count < 1:
