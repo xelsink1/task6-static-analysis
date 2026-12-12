@@ -1,0 +1,2 @@
+ INFO Checking project configured at `/Users/xelsinki/Documents/Codex/2026-12-13/new-chat/outputs/task6/pyrefly.toml`
+ INFO 0 errors
