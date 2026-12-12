@@ -1,8 +1,8 @@
 # Фактический отчёт
 
-Запуск 2026-12-12T22:36:39.824921+00:00. Python 3.12.16, macOS-26.2-arm64-arm-64bit.
+Запуск 2026-12-12T22:47:13.202562+00:00. Python 3.12.16, macOS-26.2-arm64-arm-64bit.
 
-Commit `local working tree`. SHA-256 исходников и конфигураций `a6a99baae44cd147fae55008b93873cacec3ef049b1f96c76915f45771008e10`.
+Commit `local working tree`. SHA-256 исходников и конфигураций `ffe232a7a378eec72125be01231a39b2eda3de139320439d61b37a5134343318`.
 
 | Проверка | Код возврата |
 |---|---|
@@ -97,14 +97,13 @@ All done! ✨ 🍰 ✨
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.12.16
-[tester]	WARNING	nosec encountered (B603), but no failed test on file src/ru/hse/client/ApiClient.py:95
-Run started:2026-12-12 22:36:40.667729+00:00
+Run started:2026-12-12 22:47:13.991663+00:00
 
 Test results:
 	No issues identified.
 
 Code scanned:
-	Total lines of code: 596
+	Total lines of code: 597
 	Total lines skipped (#nosec): 0
 	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 3
 
@@ -132,7 +131,7 @@ Files skipped (0):
 ````text
 ........................................................................ [ 61%]
 ..............................................                           [100%]
-118 passed in 5.76s
+118 passed in 5.70s
 
 ````
 
