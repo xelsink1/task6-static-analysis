@@ -1,0 +1,13 @@
+False -> java.lang.Boolean false -> False, canonical Java bytes match
+True -> java.lang.Boolean true -> True, canonical Java bytes match
+0 -> java.lang.Long 0 -> 0, canonical Java bytes match
+1 -> java.lang.Long 1 -> 1, canonical Java bytes match
+-7 -> java.lang.Long -7 -> -7, canonical Java bytes match
+1099511627776 -> java.lang.Long 1099511627776 -> 1099511627776, canonical Java bytes match
+9223372036854775807 -> java.lang.Long 9223372036854775807 -> 9223372036854775807, canonical Java bytes match
+-9223372036854775808 -> java.lang.Long -9223372036854775808 -> -9223372036854775808, canonical Java bytes match
+0.0 -> java.lang.Double 0.0 -> 0.0, canonical Java bytes match
+-0.0 -> java.lang.Double -0.0 -> -0.0, canonical Java bytes match
+1.25 -> java.lang.Double 1.25 -> 1.25, canonical Java bytes match
+inf -> java.lang.Double Infinity -> inf, canonical Java bytes match
+nan -> java.lang.Double NaN -> nan, canonical Java bytes match
